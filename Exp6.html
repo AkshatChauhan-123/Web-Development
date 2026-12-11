@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy - Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header {
+            background-color: #343a40;
+            color: white;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .product {
+            width: 300px;
+            margin: 20px auto;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .shirt {
+            width: 180px;
+            height: 160px;
+            margin: auto;
+            background-color: #006b43;
+            clip-path: polygon(
+                20% 0%, 80% 0%,
+                100% 20%, 85% 35%,
+                80% 30%, 80% 100%,
+                20% 100%, 20% 30%,
+                15% 35%, 0% 20%
+            );
+        }
+
+        h3 {
+            color: #343a40;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: gray;
+            font-size: 12px;
+        }
+
+        .price {
+            color: black;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            ShopEasy
+        </div>
+
+        <div class="product">
+
+            <div class="shirt"></div>
+
+            <h3>Classic Cotton T-Shirt</h3>
+
+            <p>
+                Soft, breathable cotton.
+                Regular fit. Available in multiple colors.
+            </p>
+
+            <div class="price">
+                ₹799
+                <span class="old-price">₹1,499</span>
+            </div>
+
+            <br>
+
+            <button onclick="alert('Product added to cart!')">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
