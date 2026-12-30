@@ -1,53 +1,43 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <tittle>Document</tittle>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
-    <form action="a" align="Center">
-
-        <label for="Full Name">Full Name :</label>
-        <input type="text" name="Full Name" id="Full Name">
+    <form align="center">
+        <h2>Hotel Booking Form</h2>
+        Full Name<input type="text" placeholder="Enter Your Full Name" required>
         <br><br>
-        
-        <label for="E-mail"> Email :</label>
-        <input type="email" name="Email" id="Eamil">
+        Email<input type="email" placeholder="Enter Your Email" required>
         <br><br>
-        
-        <label for="Phone No">Phone No :</label>
-        <input type="tel" name="Phone No" id="Phone No">
+        Phone No<input type="tel" placeholder="Enter Your Phone No" required>
         <br><br>
-        
-        <label for="Check In">Check-In Date</label>
-        <input type="Date" name="Check In" id="Check In">
+        Check In Date<input type="date">
         <br><br>
-
-        <label for="Check Out">check-Out Date</label>
-        <input type="Date" name="Check Out" id="Check Out">
+        Check out Date<input type="date">
         <br><br>
-
-        <label for="Room Type">Room Type :</label>
-        <select name="Room Type" id="Room Type">
-            <option value="Single">Single</option>
-            <option value="Double">Double</option>
-            <option value="Special">Special</option>
-            <option value="Luxary">Luxary</option>
-            </select>
-            <br><br>
-
-            <label for="No of Guest">No of Guest :</label>
-            <input type="Number" name="No of Guest" id="No of Guest">
-            <br><br>
-            
-            <label for="Special Request">Special Request</label>
-            <br>
-            <textarea name="Special Request" id="Special Request"></textarea> 
-            <br><br>
-
-            <button>Submit Now</button>
-            <Button>Reset Form</Button>
-
-         
+        Room Type<select>
+            <option>Select Room</option>
+            <option>Single Bed Room</option>
+             <option>Double Bed Room</option>
+              <option> Deluxe Bed Room</option>
+        </select>
+        <br><br>
+        Number Of Guest:<input type="Number" min="5">
+        <br><br>
+        Special Request<textarea name="request"></textarea>
+        <br><br>
+        <input type="button" value="Book Now">
+        <input type="button" value="Reset Form">
     </form>
-
+    <br><br><br><br><br><br><br><br><br><br>
+    <footer style="width: 100%; clear: both; display: block; text-align: center; margin-top: 30px;">
+   <p><strong>Name:</strong> Akshat Chauhan</p>
+    <p><strong>Admission No.:</strong> 2026B01011040</p>
+    <p><strong>Section:</strong> CSE-2</p>
+    </footer>
+    
 </body>
 </html>
