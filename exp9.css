@@ -61,4 +61,5 @@ h2 {
   .grid {
     grid-template-columns: 1fr; /* 1 column for mobile */
   }
+  
 }
